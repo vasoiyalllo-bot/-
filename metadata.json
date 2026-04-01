@@ -1,0 +1,5 @@
+{
+  "name": "Magic Mirror AI Editor",
+  "description": "Transform and edit your photos with AI using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
